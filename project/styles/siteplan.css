@@ -5,10 +5,9 @@
 }
 
 :root {
-    --primary-color: #374151;
-    --secondary-color: #d1d5db;
-    --primary-background-color: #111111;
-    --secondary-background-color: #dc2626;
+    --primary-color: #6c151e;
+    --primary-background-color: #0f3d3a;
+    --secondary-background-color: #f5dabf;
     --font-family: 'Arial', sans-serif;
 }
 
@@ -16,7 +15,7 @@ body {
     display: flex;
     flex-direction: column;
     min-height: 100vh;
-    background-color: var(--primary-background-color);
+    background-color: var(--primary-color);
 }
 body header {
     display: grid;
@@ -25,10 +24,8 @@ body header {
     column-gap: 1rem;
     margin: 1rem;
     width: auto;
-}
-
-body header {
     background-color: var(--secondary-background-color);
+    border: 2px solid var(--primary-background-color);
     border-radius: 20px;
 }
 main {
@@ -39,7 +36,7 @@ main {
 
 .root {
     margin-bottom: 2rem;
-    color: var(--secondary-color);
+    color: var(--secondary-background-color);
     text-align: center;
 }
 
@@ -58,7 +55,7 @@ h2::after {
     width: 0;
     height: 3px;
     border-radius: 2px;
-    background-color: var(--secondary-background-color);
+    background-color: var(--primary-background-color);
     content: "";
     animation: underline-grow 500ms ease-out forwards;
 }
@@ -68,7 +65,12 @@ h2::after {
     }
 }
 body header section {
-    margin-left: 2rem;    
+    margin-left: 2rem;  
+}
+
+body header section p,
+body header section h1 {
+    color: var(--primary-background-color);
 }
 
 body header > img
@@ -79,7 +81,7 @@ body header > img
 }
 
 section span {
-    color: var(--secondary-color);
+    color: var(--secondary-background-color);
     font-family: var(--font-family);
     font-size: 1.2rem;
     margin: 0.5rem;
@@ -102,36 +104,37 @@ section span {
     min-height: 3rem;
     margin: 0;
     padding: 0.75rem 1rem;
-    border: 1px solid var(--secondary-color);
+    border: 2px solid var(--primary-background-color);
     border-radius: 6px;
     font-size: 1rem;
 }
 
-.swatch-black {
-    background-color: #111111;
-    color: var(--secondary-color);
+.swatch-wine {
+    background-color: var(--primary-color);
+    color: var(--secondary-background-color);
 }
 
-.swatch-red {
-    background-color: #dc2626;
-    color: var(--secondary-color);
+.swatch-peach {
+    background-color: var(--secondary-background-color);
+    color: var(--primary-background-color);
 }
 
-.swatch-gray {
-    background-color: #374151;
-    color: var(--secondary-color);
-}
-
-.swatch-white {
-    background-color: #d1d5db;
-    color: var(--primary-color);
+.swatch-teal {
+    background-color: var(--primary-background-color);
+    color: var(--secondary-background-color);
 }
 
 footer {
-    color: var(--secondary-color);
     margin: 1rem;
     padding: 1rem;
     width: auto;
     background-color: var(--secondary-background-color);
+    border: 2px solid var(--primary-background-color);
     border-radius: 10px;
 }
+
+footer p {
+    color: var(--primary-background-color);
+    font-family: var(--font-family);
+}
+
