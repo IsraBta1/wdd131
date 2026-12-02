@@ -13,6 +13,9 @@
 }
 
 body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
     background-color: var(--primary-background-color);
 }
 body header {
@@ -29,6 +32,7 @@ body header {
     border-radius: 20px;
 }
 main {
+    flex: 1;
     margin: 1rem;
     width: auto;
     border-radius: 10px;}
@@ -36,6 +40,11 @@ main {
 .root {
     margin-bottom: 2rem;
     color: var(--secondary-color);
+    text-align: center;
+}
+
+.root h2 {
+    margin-inline: auto;
 }
 h2 {
     width: fit-content;
@@ -67,4 +76,62 @@ body header > img
     margin: 1rem;
     border-radius: 100%;
     right: 1rem;
+}
+
+section span {
+    color: var(--secondary-color);
+    font-family: var(--font-family);
+    font-size: 1.2rem;
+    margin: 0.5rem;
+}
+
+.color-palette {
+    text-align: center;
+}
+
+.color-palette .swatches {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.75rem;
+}
+
+.color-palette .swatch {
+    display: inline-flex;
+    align-items: center;
+    min-height: 3rem;
+    margin: 0;
+    padding: 0.75rem 1rem;
+    border: 1px solid var(--secondary-color);
+    border-radius: 6px;
+    font-size: 1rem;
+}
+
+.swatch-black {
+    background-color: #111111;
+    color: var(--secondary-color);
+}
+
+.swatch-red {
+    background-color: #dc2626;
+    color: var(--secondary-color);
+}
+
+.swatch-gray {
+    background-color: #374151;
+    color: var(--secondary-color);
+}
+
+.swatch-white {
+    background-color: #d1d5db;
+    color: var(--primary-color);
+}
+
+footer {
+    color: var(--secondary-color);
+    margin: 1rem;
+    padding: 1rem;
+    width: auto;
+    background-color: var(--secondary-background-color);
+    border-radius: 10px;
 }
