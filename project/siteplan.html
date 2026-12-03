@@ -5,12 +5,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Israel J. Betancourt Resume | Site Plan</title>
     <meta name="author" content="Israel J. Betancourt">
-    <meta name="description" content="Planning document for my professional portfolio website.">
+    <meta name="description" content="Site plan for Israel J. Betancourt's software development portfolio, including its purpose, audience, content, colors, typography, and wireframes.">
     <link rel="stylesheet" href="styles/siteplan.css">
 </head>
 <body>
-    <!--Site name: Israel J. Betancourt Resume
-        This name represents my professional identity in the software development field. -->
     <header>
         <img src="images/profile.jpeg" alt="Israel J. Betancourt" width="95" height="95">
     <section>
@@ -19,34 +17,83 @@
     </section>
     </header>
     <main>
-    <!--Site Purpose: This website will showcase my experience and skills as a professional in software development. -->
+    <section class="root">
+        <h2>Site Name</h2>
+        <p><strong>Israel J. Betancourt | Software Developer</strong></p>
+        <p>This name identifies the professional behind the portfolio and tells visitors that the website presents software development work.</p>
+    </section>
+
     <section class="root">
         <h2>Site Purpose</h2>
-        <p>This website will showcase my experience and skills as a professional in software development.</p>
-
+        <p>The website will present my software development profile in one clear place. It will help potential employers and collaborators review my background, skills, projects, and ways to contact me.</p>
     </section>
-    <!--Scenarios: How can this website better showcase my potential and value as a professional?
-                        How can I best present my accomplishments in writing? -->
+
     <section class="root">
         <h2>Scenarios</h2>
         <p>How can this website better showcase my potential and value as a professional?</p>
         <p>How can I best present my accomplishments in writing?</p>
+        <p>Which programming languages, tools, and technologies do I use?</p>
+        <p>Where can a recruiter view my projects or contact me?</p>
     </section>
-    <!--Content: This website will include information about my experience, skills, and completed projects. -->
+
     <section class="root">
         <h2>Content</h2>
-        <p>This website will include information about my experience, skills, and completed projects.</p>
+        <ul class="content-list">
+            <li><strong>Introduction:</strong> name, professional role, short profile, and a link to the resume.</li>
+            <li><strong>About and experience:</strong> background, education, work history, and accomplishments.</li>
+            <li><strong>Skills:</strong> programming languages, tools, and technical strengths.</li>
+            <li><strong>Projects:</strong> selected work with a summary, technologies used, and links when available.</li>
+            <li><strong>Contact:</strong> professional email and relevant profile links.</li>
+        </ul>
     </section>
 
-
-    <!--Color Schema: Wine red, teal green, and peach. -->
     <section class="root color-palette">
         <h2>Color Schema</h2> <br>
         <div class="swatches">
             <span class="swatch swatch-wine">Wine Red #6c151e</span>
             <span class="swatch swatch-teal">Teal Green #0f3d3a</span>
             <span class="swatch swatch-peach">Peach #f5dabf</span>
+        </div> <br>
+        <p>Wine red is the main page background and accent. Teal green is used for borders and structural details. Peach is used for the header, footer, and readable text on dark backgrounds.</p>
+    </section>
+
+    <section class="root">
+        <h2>Typography</h2>
+        <p><strong>Headings: Georgia, serif.</strong> I will use this font for the site name, page title, and section headings to create a clear visual hierarchy.</p>
+        <p><strong>Body text: Arial, sans-serif.</strong> I will use this font for paragraphs, project descriptions, navigation, and buttons because it is familiar and easy to read on phones and computers.</p>
+        <p>Both fonts are available as system fonts, so the page does not depend on an external font service.</p>
+    </section>
+
+    <section class="root wireframes-section">
+        <h2>Wireframes</h2>
+        <p>These sketches show how the portfolio content will be arranged on desktop and mobile screens.</p>
+        <div class="wireframe-grid">
+            <figure class="wireframe-figure">
+                <figcaption>Desktop layout</figcaption>
+                <div class="wireframe wireframe-desktop">
+                    <div class="wireframe-header"><span>Name / logo</span><span>About | Skills | Projects | Contact</span></div>
+                    <div class="wireframe-hero"><strong>Introduction and role</strong><span>Profile image, short summary, resume and contact links</span></div>
+                    <div class="wireframe-columns">
+                        <div class="wireframe-block"><strong>About and experience</strong><span>Background, education, and work history</span></div>
+                        <div class="wireframe-block"><strong>Skills</strong><span>Languages, tools, and strengths</span></div>
+                    </div>
+                    <div class="wireframe-projects"><strong>Selected projects</strong><span>Project 1&nbsp;&nbsp; Project 2&nbsp;&nbsp; Project 3</span></div>
+                    <div class="wireframe-footer">Contact links and copyright</div>
+                </div>
+            </figure>
+            <figure class="wireframe-figure">
+                <figcaption>Mobile layout</figcaption>
+                <div class="wireframe wireframe-mobile">
+                    <div class="wireframe-header"><span>Name / logo</span><span>Menu</span></div>
+                    <div class="wireframe-hero"><strong>Introduction and role</strong><span>Profile image, summary, resume and contact links</span></div>
+                    <div class="wireframe-block"><strong>About and experience</strong><span>Background and work history</span></div>
+                    <div class="wireframe-block"><strong>Skills</strong><span>Languages and tools</span></div>
+                    <div class="wireframe-projects"><strong>Selected projects</strong><span>Project 1<br>Project 2<br>Project 3</span></div>
+                    <div class="wireframe-footer">Contact links and copyright</div>
+                </div>
+            </figure>
         </div>
+        <p>On desktop, the experience and skills sections will sit side by side. On mobile, they will stack in one column, and the navigation will collapse into a menu.</p>
     </section>
     </main>
     <footer>
