@@ -17,6 +17,7 @@ if (productSelect) {
     });
 }
 
+
 const reviewCountElement = document.querySelector("#reviewCount");
 
 if (reviewCountElement) {
