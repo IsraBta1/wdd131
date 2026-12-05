@@ -88,9 +88,10 @@ const reviewForm = document.querySelector("form[action='review.html']");
 
 if (reviewForm) {
     reviewForm.addEventListener("submit", () => {
-        const submittedAt = document.querySelector("#submittedAt");
-        if (submittedAt) {
-            submittedAt.value = Date.now().toString();
-        }
+        const submittedAt = document.createElement("input");
+        submittedAt.type = "hidden";
+        submittedAt.name = "submittedAt";
+        submittedAt.value = Date.now().toString();
+        reviewForm.appendChild(submittedAt);
     });
 }
