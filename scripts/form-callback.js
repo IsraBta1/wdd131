@@ -22,38 +22,56 @@ const reviewCountElement = document.querySelector("#reviewCount");
 
 if (reviewCountElement) {
     const params = new URLSearchParams(window.location.search);
-    const productSelectId = params.get("productName");
-    const product = products.find((item) => item.id === productSelectId);
-
-    const submittedReview = {
-        product: product ? product.name : productSelectId || "No especificado",
-        rating: params.get("rating") || "No especificado",
-        installDate: params.get("installDate") || "No especificado",
-        reviewText: params.get("reviewText") || "Sin comentario",
-        userName: params.get("userName") || "Anónimo",
-        features: [
-            params.get("durability") ? "Durabilidad" : null,
-            params.get("easeOfUse") ? "Facilidad de uso" : null,
-            params.get("performance") ? "Rendimiento" : null,
-            params.get("design") ? "Diseño" : null
-        ].filter(Boolean)
-    };
+    const isSubmission = params.has("productName") && params.has("rating") && params.has("installDate");
 
     let reviewCount = Number(localStorage.getItem("reviewCount") || 0);
-    reviewCount += 1;
-    localStorage.setItem("reviewCount", reviewCount);
+
+    if (isSubmission) {
+        const submissionKey = `submitted:${window.location.search}`;
+
+        if (!sessionStorage.getItem(submissionKey)) {
+            const productSelectId = params.get("productName");
+            const product = products.find((item) => item.id === productSelectId);
+
+            const submittedReview = {
+                product: product ? product.name : productSelectId || "No especificado",
+                rating: params.get("rating") || "No especificado",
+                installDate: params.get("installDate") || "No especificado",
+                reviewText: params.get("reviewText") || "Sin comentario",
+                userName: params.get("userName") || "Anónimo",
+                features: [
+                    params.get("durability") ? "Durabilidad" : null,
+                    params.get("easeOfUse") ? "Facilidad de uso" : null,
+                    params.get("performance") ? "Rendimiento" : null,
+                    params.get("design") ? "Diseño" : null
+                ].filter(Boolean)
+            };
+
+            reviewCount += 1;
+            localStorage.setItem("reviewCount", reviewCount);
+            sessionStorage.setItem(submissionKey, "true");
+
+            const savedReviews = JSON.parse(localStorage.getItem("submittedReviews") || "[]");
+            savedReviews.unshift(submittedReview);
+            localStorage.setItem("submittedReviews", JSON.stringify(savedReviews.slice(0, 20)));
+        }
+    }
+
     reviewCountElement.textContent = reviewCount;
 
     const savedReviews = JSON.parse(localStorage.getItem("submittedReviews") || "[]");
-    savedReviews.unshift(submittedReview);
-    localStorage.setItem("submittedReviews", JSON.stringify(savedReviews.slice(0, 20)));
+    const displayedReview = isSubmission
+        ? savedReviews[0]
+        : savedReviews[0];
 
-    document.querySelector("#submittedProduct").textContent = submittedReview.product;
-    document.querySelector("#submittedRating").textContent = `${submittedReview.rating} estrella(s)`;
-    document.querySelector("#submittedInstallDate").textContent = submittedReview.installDate;
-    document.querySelector("#submittedFeatures").textContent = submittedReview.features.join(", ") || "Ninguna seleccionada";
-    document.querySelector("#submittedReview").textContent = submittedReview.reviewText;
-    document.querySelector("#submittedUser").textContent = submittedReview.userName;
+    if (displayedReview) {
+        document.querySelector("#submittedProduct").textContent = displayedReview.product;
+        document.querySelector("#submittedRating").textContent = `${displayedReview.rating} estrella(s)`;
+        document.querySelector("#submittedInstallDate").textContent = displayedReview.installDate;
+        document.querySelector("#submittedFeatures").textContent = displayedReview.features.join(", ") || "Ninguna seleccionada";
+        document.querySelector("#submittedReview").textContent = displayedReview.reviewText;
+        document.querySelector("#submittedUser").textContent = displayedReview.userName;
+    }
 }
 
 const currentYearElement = document.querySelector("#currentyear");
@@ -64,4 +82,15 @@ if (currentYearElement) {
 const lastModifiedElement = document.querySelector("#lastModified");
 if (lastModifiedElement) {
     lastModifiedElement.textContent += document.lastModified;
+}
+
+const reviewForm = document.querySelector("form[action='review.html']");
+
+if (reviewForm) {
+    reviewForm.addEventListener("submit", () => {
+        const submittedAt = document.querySelector("#submittedAt");
+        if (submittedAt) {
+            submittedAt.value = Date.now().toString();
+        }
+    });
 }
