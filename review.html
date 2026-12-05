@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Review Confirmation</title>
+    <link rel="stylesheet" href="styles/form.css">
+    <script src="scripts/form-callback.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>Thank You!</h1>
+    </header>
+    <main>
+        <section class="confirmation" aria-live="polite">
+            <p>Your product review has been submitted successfully.</p>
+            <p>Reviews completed: <strong id="reviewCount">0</strong></p>
+
+            <dl class="submitted-review">
+                <dt>Producto</dt><dd id="submittedProduct">-</dd>
+                <dt>Calificación</dt><dd id="submittedRating">-</dd>
+                <dt>Fecha de instalación</dt><dd id="submittedInstallDate">-</dd>
+                <dt>Características útiles</dt><dd id="submittedFeatures">-</dd>
+                <dt>Comentario</dt><dd id="submittedReview">-</dd>
+                <dt>Usuario</dt><dd id="submittedUser">-</dd>
+            </dl>
+
+            <a class="return-link" href="form.html">Submit another review</a>
+        </section>
+    </main>
+    <footer>
+        <p>&copy;<span id="currentyear"></span> Israel J. Betancourt • Bolivar City / Venezuela</p>
+        <p id="lastModified">Last Modification: </p>
+    </footer>
+</body>
+</html>
