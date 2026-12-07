@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="Contact Israel J. Betancourt about software development projects and opportunities.">
+	<meta name="author" content="Israel J. Betancourt">
+	<title>Contact | Israel J. Betancourt</title>
+	<link rel="stylesheet" href="styles/resume.css">
+</head>
+<body>
+	<header class="site-header">
+		<a class="brand" href="index.html" aria-label="Israel J. Betancourt, home">Israel J. Betancourt<span>Software Developer</span></a>
+		<button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-navigation">
+			<img class="menu-icon" src="images/3844437-hamburger-list-menu-more-navigation_110311.svg" alt="">
+			<img class="close-icon" src="images/150997_x_v6b97b0d515.svg" alt="">
+		</button>
+		<nav class="primary-nav" id="primary-navigation" aria-label="Main navigation">
+			<a href="index.html">Home</a>
+			<a href="experience.html">Experience</a>
+			<a href="contact.html" aria-current="page">Contact</a>
+		</nav>
+	</header>
+	<main>
+		<section class="contact-intro">
+			<p class="eyebrow">Let's connect</p>
+			<h1>Good work starts with a conversation.</h1>
+			<p class="lead">Share your experience with my portfolio, or get in touch about a question, opportunity, or project.</p>
+		</section>
+		<section class="feedback-section" aria-labelledby="feedback-title">
+			<div class="feedback-heading">
+				<p class="eyebrow">Your feedback</p>
+				<h2 id="feedback-title">How was your experience?</h2>
+				<p>Your comments will be sent to my email. Please don't include sensitive information.</p>
+			</div>
+			<form id="feedback-form" action="https://formsubmit.co/ajax/israbta18@gmail.com" method="POST">
+				<input type="hidden" name="_subject" value="Portfolio feedback">
+				<div class="form-field">
+					<label for="visitor-name">Your name</label>
+					<input id="visitor-name" name="name" type="text" autocomplete="name" maxlength="100" required>
+				</div>
+				<div class="form-field">
+					<label for="visitor-email">Your email</label>
+					<input id="visitor-email" name="email" type="email" autocomplete="email" maxlength="254" required>
+				</div>
+				<div class="form-field">
+					<label for="visitor-message">Comments about your experience</label>
+					<textarea id="visitor-message" name="message" rows="6" maxlength="3000" required></textarea>
+				</div>
+				<button class="button button-primary" type="submit">Send comments <span aria-hidden="true">&rarr;</span></button>
+				<p id="feedback-status" class="form-status" role="status" aria-live="polite"></p>
+			</form>
+		</section>
+		<section class="contact-details" aria-labelledby="contact-details-title">
+			<h2 id="contact-details-title">Find me here</h2>
+			<div class="contact-row">
+				<span>Email</span>
+				<a href="mailto:israbta18@gmail.com">israbta18@gmail.com <span aria-hidden="true">&nearr;</span></a>
+			</div>
+			<div class="contact-row">
+				<span>LinkedIn</span>
+                <a href="https://www.linkedin.com/in/israel-betancourt" target="_blank" rel="noopener noreferrer">Israel J. Betancourt <span aria-hidden="true">&nearr;</span></a>
+			</div>
+			<div class="contact-row">
+				<span>GitHub</span>
+				<a href="https://github.com/israbta18" target="_blank" rel="noopener noreferrer">israbta18 <span aria-hidden="true">&nearr;</span></a>
+			</div>
+			<p class="contact-note">Update your LinkedIn and GitHub profile URLs before publishing this page.</p>
+		</section>
+	</main>
+	<footer class="site-footer">
+		<p>&copy; 2026 Israel J. Betancourt</p>
+		<a href="index.html">Back to home</a>
+	</footer>
+	<script src="scripts/contact.js" defer></script>
+	<script src="scripts/menu.js" defer></script>
+</body>
+</html>
