@@ -33,15 +33,17 @@
 				<h2 id="skills-title">Skills</h2>
 			</div>
 			<ul class="skill-list">
-				<li><span>01</span>HTML 5</li>
-				<li><span>02</span>Responsive CSS 3</li>
-				<li><span>03</span>JavaScript</li>
-                <li><span>04</span>C#</li>
-                <li><span>05</span>MySQL</li>
-                <li><span>06</span>Python</li>
-				<li><span>05</span>Accessible interfaces</li>
-                <li><span>06</span>Version control (Git) and GitHub projects</li>
-                <li><span>07</span>Web Performance Optimization</li>
+				<li><img class="skill-icon" src="images/html.svg" alt="">HTML 5</li>
+				<li><img class="skill-icon" src="images/css.svg" alt="">Responsive CSS 3</li>
+				<li><img class="skill-icon" src="images/javascript.svg" alt="">JavaScript</li>
+				<li><img class="skill-icon" src="images/csharp.svg" alt="">C#</li>
+				<li><img class="skill-icon" src="images/mysql.svg" alt="">MySQL</li>
+				<li><img class="skill-icon" src="images/python.svg" alt="">Python</li>
+				<li><img class="skill-icon" src="images/accessible-interfaces.png" alt="">Accessible interfaces</li>
+				<li><img class="skill-icon" src="images/git.svg" alt=""><img class="skill-icon" src="images/github.svg" alt="">Version control (Git) and GitHub projects</li>
+				<li><img class="skill-icon" src="images/web-performance-optimization.svg" alt="">Web Performance Optimization</li>
+				<li><img class="skill-icon" src="images/windows.svg" alt="">Windows</li>
+				<li><img class="skill-icon" src="images/archlinux.svg" alt="">Arch Linux</li>
 			</ul>
 		</section>
 		<section class="content-section" aria-labelledby="projects-title">
@@ -49,23 +51,73 @@
 				<p class="eyebrow">02 / Selected work</p>
 				<h2 id="projects-title">Projects</h2>
 			</div>
-			<div class="project-list">
-				<article class="project-item">
-					<p class="project-number">Project 01</p>
-					<div>
-						<h3>[Add a project title]</h3>
-						<p>[Describe the problem, what you built, and the tools you used.]</p>
-					</div>
-					<span class="project-arrow" aria-hidden="true">&nearr;</span>
-				</article>
-				<article class="project-item">
-					<p class="project-number">Project 02</p>
-					<div>
-						<h3>[Add a project title]</h3>
-						<p>[Share one result or lesson from this project.]</p>
-					</div>
-					<span class="project-arrow" aria-hidden="true">&nearr;</span>
-				</article>
+			<div class="project-showcase">
+				<div class="project-filters" role="group" aria-label="Filter projects by technology">
+					<button class="project-filter is-active" type="button" data-filter="all" aria-pressed="true">All</button>
+					<button class="project-filter" type="button" data-filter="web" aria-pressed="false">Web</button>
+					<button class="project-filter" type="button" data-filter="csharp" aria-pressed="false">C#</button>
+					<button class="project-filter" type="button" data-filter="python" aria-pressed="false">Python</button>
+				</div>
+				<div class="project-list">
+					<article class="project-item" data-category="web">
+						<p class="project-number">01 / Web design</p>
+						<a class="project-preview" href="https://israbta1.github.io/wdd130/wwr/trips.html" target="_blank" rel="noopener noreferrer" aria-label="Open the White Water Rafting live website">
+							<img src="images/preview-wdd130.webp" alt="White Water Rafting trips page with three trip cards and a comparison table" width="1280" height="900" loading="lazy">
+							<span>Live preview <span aria-hidden="true">&nearr;</span></span>
+						</a>
+						<div class="project-copy">
+							<h3>White Water Rafting Website</h3>
+							<p>A responsive multi-page site for a rafting company, with trip descriptions, a comparison table, and clear paths to explore routes and contact the business.</p>
+						</div>
+						<p class="project-tech">HTML · CSS</p>
+						<a class="project-link" href="https://github.com/IsraBta1/wdd130/tree/main/wwr" target="_blank" rel="noopener noreferrer">View source on GitHub <span aria-hidden="true">&nearr;</span></a>
+					</article>
+					<article class="project-item" data-category="csharp">
+						<p class="project-number">02 / C#</p>
+						<div class="project-terminal" role="img" aria-label="C sharp console flow: select products, build an order, calculate the total, and process payment">
+							<div class="terminal-bar"><span></span><span></span><span></span><span>OnlineOrdering</span></div>
+							<pre><code>&gt; Select products
+&gt; Build an order
+&gt; Calculate total
+&gt; Process payment<span class="terminal-cursor">_</span></code></pre>
+						</div>
+						<div class="project-copy">
+							<h3>Online Ordering System</h3>
+							<p>An interactive console application for building customer orders, calculating totals, preparing shipping details, and selecting a payment method.</p>
+						</div>
+						<p class="project-tech">C# · Object-oriented programming</p>
+						<a class="project-link" href="https://github.com/IsraBta1/cse210-hw/tree/main/week04/OnlineOrdering" target="_blank" rel="noopener noreferrer">View source on GitHub <span aria-hidden="true">&nearr;</span></a>
+					</article>
+					<article class="project-item" data-category="python">
+						<p class="project-number">03 / Python</p>
+						<div class="project-terminal" role="img" aria-label="Python receipt flow: read products, process order rows, generate a receipt, and archive the transaction">
+							<div class="terminal-bar"><span></span><span></span><span></span><span>receipt.py</span></div>
+							<pre><code>&gt; Read products.csv
+&gt; Process order rows
+&gt; Generate receipt
+&gt; Archive transaction<span class="terminal-cursor">_</span></code></pre>
+						</div>
+						<div class="project-copy">
+							<h3>CSV Receipt Processor</h3>
+							<p>Reads product and order data from CSV files, calculates receipts, and archives transactions with timestamped logs. Also supports manual order entry.</p>
+						</div>
+						<p class="project-tech">Python · CSV · File handling</p>
+						<a class="project-link" href="https://github.com/IsraBta1/Python-projects/tree/main/activities_Week_5" target="_blank" rel="noopener noreferrer">View source on GitHub <span aria-hidden="true">&nearr;</span></a>
+					</article>
+					<article class="project-item" data-category="web">
+						<p class="project-number">04 / Front end</p>
+						<a class="project-preview" href="https://israbta1.github.io/wdd131/filtered-temples.html" target="_blank" rel="noopener noreferrer" aria-label="Open the Temple Album live website">
+							<img src="images/preview-wdd131.webp" alt="Temple Album page showing temple photos in a responsive gallery" width="1280" height="900" loading="lazy">
+							<span>Live preview <span aria-hidden="true">&nearr;</span></span>
+						</a>
+						<div class="project-copy">
+							<h3>Interactive Web Projects</h3>
+							<p>Responsive web assignments including a temple gallery, product review flow, and a country information page with JavaScript-powered data and weather.</p>
+						</div>
+						<p class="project-tech">HTML · CSS · JavaScript</p>
+						<a class="project-link" href="https://github.com/IsraBta1/wdd131" target="_blank" rel="noopener noreferrer">View source on GitHub <span aria-hidden="true">&nearr;</span></a>
+					</article>
+				</div>
 			</div>
 		</section>
 		<section class="content-section experience-section" aria-labelledby="background-title">
@@ -82,6 +134,7 @@
 		<p>&copy; 2026 Israel J. Betancourt</p>
 		<a href="contact.html">Contact</a>
 	</footer>
+	<script src="scripts/projects.js" defer></script>
 	<script src="scripts/menu.js" defer></script>
 </body>
 </html>
