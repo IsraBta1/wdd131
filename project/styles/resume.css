@@ -172,6 +172,10 @@ h1 {
     font-size: 4.5rem;
 }
 
+.intro h1 {
+    font-size: 4rem;
+}
+
 h2 {
     margin-bottom: 1rem;
     font-size: 2.5rem;
@@ -824,12 +828,20 @@ a:focus-visible {
         font-size: 3rem;
     }
 
+    .intro h1 {
+        font-size: 2.65rem;
+    }
+
     h2 {
         font-size: 2rem;
     }
 }
 
 @media (max-width: 460px) {
+    .intro h1 {
+        font-size: 2.35rem;
+    }
+
     .skill-list {
         grid-template-columns: 1fr;
     }
