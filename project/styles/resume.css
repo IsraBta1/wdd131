@@ -28,6 +28,16 @@ a {
     color: inherit;
 }
 
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    clip-path: inset(50%);
+}
+
 .site-header,
 main,
 .site-footer {
@@ -696,9 +706,19 @@ h3 {
 }
 
 .contact-row a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
     color: var(--wine);
     font-weight: 700;
     overflow-wrap: anywhere;
+}
+
+.contact-icon {
+    flex: 0 0 1.5rem;
+    width: 1.5rem;
+    height: 1.5rem;
+    object-fit: contain;
 }
 
 .contact-note {

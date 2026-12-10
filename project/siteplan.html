@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Israel J. Betancourt Resume | Site Plan</title>
+    <title>Israel J. Betancourt Portfolio | Site Plan</title>
     <meta name="author" content="Israel J. Betancourt">
     <meta name="description" content="Site plan for Israel J. Betancourt's software development portfolio, including its purpose, audience, content, colors, typography, and wireframes.">
     <link rel="stylesheet" href="styles/siteplan.css">
@@ -39,22 +39,33 @@
     <section class="root">
         <h2>Content</h2>
         <ul class="content-list">
-            <li><strong>Introduction:</strong> name, professional role, short profile, and a link to the resume.</li>
-            <li><strong>About and experience:</strong> background, education, work history, and accomplishments.</li>
-            <li><strong>Skills:</strong> programming languages, tools, and technical strengths.</li>
-            <li><strong>Projects:</strong> selected work with a summary, technologies used, and links when available.</li>
-            <li><strong>Contact:</strong> professional email and relevant profile links.</li>
+            <li><strong>Home:</strong> name, professional role, profile image, short introduction, and links to projects and contact information.</li>
+            <li><strong>Experience:</strong> technical skills, education, work background, and selected projects with technology filters and source links.</li>
+            <li><strong>Contact:</strong> a validated feedback form, professional email, and profile links.</li>
+            <li><strong>References:</strong> citations for third-party icons and course requirements.</li>
+        </ul>
+    </section>
+
+    <section class="root">
+        <h2>Interaction and Accessibility</h2>
+        <ul class="content-list">
+            <li>The responsive navigation opens, closes, and supports keyboard dismissal.</li>
+            <li>Project filters are built from an array of project objects, update the visible cards, and announce the result to assistive technology.</li>
+            <li>The selected project filter is saved in local storage and restored on the next visit.</li>
+            <li>Contact fields use labels, appropriate input types, and required-field validation.</li>
+            <li>Project preview images use WebP and lazy loading; the above-the-fold profile image loads immediately.</li>
         </ul>
     </section>
 
     <section class="root color-palette">
         <h2>Color Schema</h2> <br>
         <div class="swatches">
+            <span class="swatch swatch-paper">Warm White #fff8f0</span>
             <span class="swatch swatch-wine">Wine Red #6c151e</span>
             <span class="swatch swatch-teal">Teal Green #0f3d3a</span>
             <span class="swatch swatch-peach">Peach #f5dabf</span>
         </div> <br>
-        <p>Wine red is the main page background and accent. Teal green is used for borders and structural details. Peach is used for the header, footer, and readable text on dark backgrounds.</p>
+        <p>Warm white (#fff8f0) is the main page background. Wine red (#6c151e) is used for headings and primary emphasis. Teal green (#0f3d3a) supports navigation and structural details. Peach (#f5dabf) is a secondary accent.</p>
     </section>
 
     <section class="root">
@@ -66,38 +77,39 @@
 
     <section class="root wireframes-section">
         <h2>Wireframes</h2>
-        <p>These sketches show how the portfolio content will be arranged on desktop and mobile screens.</p>
+        <p>These sketches summarize the shared visual structure of the Home, Experience, and Contact pages at desktop and mobile sizes.</p>
         <div class="wireframe-grid">
             <figure class="wireframe-figure">
                 <figcaption>Desktop layout</figcaption>
                 <div class="wireframe wireframe-desktop">
-                    <div class="wireframe-header"><span>Name / logo</span><span>About | Skills | Projects | Contact</span></div>
-                    <div class="wireframe-hero"><strong>Introduction and role</strong><span>Profile image, short summary, resume and contact links</span></div>
+                    <div class="wireframe-header"><span>Name / logo</span><span>Home | Experience | Contact</span></div>
+                    <div class="wireframe-hero"><strong>Home: introduction and role</strong><span>Profile image, short summary, links to projects and contact</span></div>
                     <div class="wireframe-columns">
-                        <div class="wireframe-block"><strong>About and experience</strong><span>Background, education, and work history</span></div>
-                        <div class="wireframe-block"><strong>Skills</strong><span>Languages, tools, and strengths</span></div>
+                        <div class="wireframe-block"><strong>Experience: skills and background</strong><span>Languages, tools, education, and work history</span></div>
+                        <div class="wireframe-block"><strong>Project filters</strong><span>Cards grouped by web, C#, and Python</span></div>
                     </div>
-                    <div class="wireframe-projects"><strong>Selected projects</strong><span>Project 1&nbsp;&nbsp; Project 2&nbsp;&nbsp; Project 3</span></div>
-                    <div class="wireframe-footer">Contact links and copyright</div>
+                    <div class="wireframe-projects"><strong>Contact page</strong><span>Feedback form and professional links</span></div>
+                    <div class="wireframe-footer">References, contact link, and copyright</div>
                 </div>
             </figure>
             <figure class="wireframe-figure">
                 <figcaption>Mobile layout</figcaption>
                 <div class="wireframe wireframe-mobile">
                     <div class="wireframe-header"><span>Name / logo</span><span>Menu</span></div>
-                    <div class="wireframe-hero"><strong>Introduction and role</strong><span>Profile image, summary, resume and contact links</span></div>
-                    <div class="wireframe-block"><strong>About and experience</strong><span>Background and work history</span></div>
-                    <div class="wireframe-block"><strong>Skills</strong><span>Languages and tools</span></div>
-                    <div class="wireframe-projects"><strong>Selected projects</strong><span>Project 1<br>Project 2<br>Project 3</span></div>
-                    <div class="wireframe-footer">Contact links and copyright</div>
+                    <div class="wireframe-hero"><strong>Home: introduction</strong><span>Profile image and links to work and contact</span></div>
+                    <div class="wireframe-block"><strong>Experience</strong><span>Skills, education, and work history</span></div>
+                    <div class="wireframe-block"><strong>Project filters</strong><span>Cards grouped by technology</span></div>
+                    <div class="wireframe-projects"><strong>Contact</strong><span>Feedback form and profile links</span></div>
+                    <div class="wireframe-footer">References and copyright</div>
                 </div>
             </figure>
         </div>
-        <p>On desktop, the experience and skills sections will sit side by side. On mobile, they will stack in one column, and the navigation will collapse into a menu.</p>
+        <p>On mobile, the pages keep the same content and actions in a single column, while the navigation collapses into a keyboard-accessible menu.</p>
     </section>
     </main>
     <footer>
         <p>&copy; Israel J. Betancourt • Bolivar City, Venezuela.</p>
+        <a href="references.html">References</a>
     </footer>
 
 </body>
